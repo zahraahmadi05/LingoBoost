@@ -30,7 +30,7 @@ const dailyBtn = document.getElementById("daily-btn");
 const wordDoneDate = localStorage.getItem("wordDoneDate");
 
 if (wordDoneDate === today) {
-  messageEl.textContent = "You got today's word.";
+  messageEl.textContent = "You got today's word. Congratulations";
   partyPaper.classList.remove("hidden");
   dailyBtn.removeAttribute("href");
   dailyBtn.classList.add("opacity-50", "cursor-not-allowed");
