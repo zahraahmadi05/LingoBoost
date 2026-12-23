@@ -24,7 +24,7 @@ function createCategoryCard(cat) {
                 class="text-[#7394EF] text-xs self-start"
                 >${countWords(cat.id)} Words</span
               >
-              <img src="icons/arrow-right.png" alt="" class="w-5 h-6 shrink-0" />
+              <img src="icons/circle-arrow-right.svg" alt="" class="w-5 h-6 shrink-0" />
             </div>
           </a>
     `;
