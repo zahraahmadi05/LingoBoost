@@ -1,31 +1,34 @@
-<body>
-  <main>
-    <section class="min-h-screen flex flex-col p-6">
-      <div class="flex flex-col items-center gap-4">
-        <img
-          src="icons/lotus-logo.png"
-          alt="leaf-logo"
-          class="w-22 h-22 mt-10"
-        />
-        <h1 class="text-blue-950 text-4xl font-bold">LingoBoost</h1>
-        <span class="text-blue-600 text-2xl text-center">
-          Small steps.
-          <br />
-          Big progress.
-        </span>
-        <img src="icons/book-logo.png" alt="books-logo" class="w-34 h-34" />
-        <p class="text-center text-purple-700">
-          Learn new words, improve <br />
-          your grammar, and speak with <br />
-          confidence -- every day.
-        </p>
-        <a
-          class="bg-blue-700 text-2xl text-white px-10 py-3 rounded-4xl mt-auto block w-60 text-center"
-          href="welcome.html"
-        >
-          Get Started →
-        </a>
-      </div>
-    </section>
-  </main>
-</body>;
+import BookIcon from "../components/common/BookIcon";
+import Logo from "../components/common/Logo";
+import Tagline from "../components/common/Tagline";
+import Title from "../components/common/Title";
+
+function LandingPage() {
+  return (
+    <>
+      <main>
+        <section className="min-h-screen flex flex-col p-6">
+          <div className="flex flex-col items-center gap-4">
+            <Logo />
+            <Title />
+            <Tagline />
+            <BookIcon />
+            <p className="text-center text-purple-700">
+              Learn new words, improve <br />
+              your grammar, and speak with <br />
+              confidence -- every day.
+            </p>
+            <a
+              className="bg-blue-700 text-2xl text-white px-10 py-3 rounded-4xl mt-auto block w-60 text-center"
+              href="welcome.html"
+            >
+              Get Started
+            </a>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
+
+export default LandingPage;
